@@ -5,9 +5,11 @@ Octopus Energy account (Great Britain) into Gladys: your electricity and gas
 meters, the half-hourly electricity consumption in the Gladys energy
 monitoring, yesterday's gas use, your current unit rates and standing
 charges, and the public **Agile** prices with
-"cheapest hours" scene triggers. Octopus Energy is a trademark of Octopus
-Energy Group. For Octopus Energy **France**, use the Octopus Energy France
+"cheapest hours" scene triggers.
+For Octopus Energy **France**, use the Octopus Energy France
 integration instead: this one only talks to the British API.
+
+Octopus Energy and its logo are trademarks of Octopus Energy Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Octopus Energy Ltd.
 
 ## What you get
 

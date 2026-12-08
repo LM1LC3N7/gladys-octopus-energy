@@ -5,9 +5,11 @@ compte Octopus Energy (Grande-Bretagne) dans Gladys : vos compteurs
 d'électricité et de gaz, la consommation d'électricité par demi-heure dans le
 suivi énergétique de Gladys, le gaz consommé la veille, vos prix du kWh et
 abonnements journaliers actuels, et les prix **Agile** publics avec des déclencheurs de scène « heures
-les moins chères ». Octopus Energy est une marque d'Octopus Energy Group.
+les moins chères ».
 Pour Octopus Energy **France**, utilisez plutôt l'intégration Octopus Energy
 France : celle-ci ne parle qu'à l'API britannique.
+
+Octopus Energy et son logo sont des marques d'Octopus Energy Ltd. Cette intégration est non officielle, sans lien avec Octopus Energy Ltd ni approuvée par Octopus Energy Ltd.
 
 ## Ce que vous obtenez
 

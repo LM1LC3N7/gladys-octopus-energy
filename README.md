@@ -13,6 +13,8 @@ version** (Kraken GraphQL with an e-mail and password login, see TODO.md).
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+Octopus Energy and its logo are trademarks of Octopus Energy Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Octopus Energy Ltd.
+
 ## How it works
 
 ```

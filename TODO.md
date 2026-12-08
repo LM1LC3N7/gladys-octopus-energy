@@ -35,6 +35,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (Constantine the Octopus logomark) taken from the inline SVG in the header of https://octopus.energy/ (no brand rule found on /press/); Octopus Energy Ltd read in the footer of https://octopus.energy/.
+
 - **Great Britain only: Germany and Italy are not covered in this version.**
   Octopus France is covered by guim31/gladys-octopus-fr.
   Germany (`api.oeg-kraken.energy`) and Italy (`api.oeit-kraken.energy`) run
